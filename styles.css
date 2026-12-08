@@ -36,6 +36,14 @@ h1 { margin-block: .65rem 1rem; font-size: clamp(2.9rem, 8vw, 6.1rem); letter-sp
 .intro { max-width: 36ch; color: var(--muted); font-size: clamp(1rem, 2vw, 1.23rem); }
 .button { display: inline-flex; align-items: center; gap: .85rem; margin-top: 1.5rem; padding: .7rem 1rem; background: var(--green); color: white; text-decoration: none; font-weight: 700; border-radius: .45rem; }
 .button:hover { background: #142e23; }
+.actions, .contact { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+.actions { margin-top: 1.5rem; }
+.actions .button, .contact .button { margin-top: 0; }
+.button.secondary { background: transparent; color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.button.secondary:hover { background: #d8e4d6; }
+.contact { justify-content: space-between; }
+.contact p { margin-top: .5rem; color: var(--muted); }
+.records .credential { font-size: .85rem; }
 .workflow { padding: clamp(1.2rem, 4vw, 2.4rem); background: var(--ink); border-radius: 1rem; color: #f6faf1; }
 .workflow h2 { font-size: 1.3rem; letter-spacing: -.02em; }
 .workflow ol { margin: 1.2rem 0 0; padding-inline-start: 1.5rem; }
