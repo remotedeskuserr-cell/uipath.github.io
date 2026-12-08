@@ -1,10 +1,106 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>My RPA Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chaitanya Doneparthi’s UiPath portfolio. Explore chargeback reconciliation, Orchestrator migration, and intelligent invoice processing.">
+  <title>Chaitanya Doneparthi | UiPath Automation Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Welcome to My RPA Website</h1>
-  <p>Hi, I'm [Your Name]. I work on UiPath, Automation Anywhere, and RPA projects.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Chaitanya Doneparthi</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="intro">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Senior Associate, Automation</p>
+          <h1 id="intro">Chaitanya<br>Doneparthi</h1>
+          <p class="intro">I build UiPath automations for enterprise workflows, from invoice processing and cloud migration to AI-assisted reconciliation.</p>
+          <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="workflow" aria-labelledby="workflow-title">
+          <h2 id="workflow-title">Inside the chargeback workflow</h2>
+          <ol>
+            <li>UiPath exports transaction data</li>
+            <li>.NET compares CSV records</li>
+            <li>UiPath Agent explains discrepancies</li>
+            <li>Business team reviews in Action Center</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <div class="projects">
+        <article class="project featured">
+          <p class="eyebrow">Agentic automation</p>
+          <h3>Chargeback reconciliation</h3>
+          <p>I automated CSV extraction and built a rule-based .NET comparison to flag discrepancies. A UiPath Agent used Batch Transform to explain the differences and recommend corrective actions. I built an HTML dashboard integrated with Action Center so the business team could review the results.</p>
+          <p class="tools">UiPath Agent Builder · C# · Batch Transform · Action Center</p>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Cloud migration</p>
+          <h3>Orchestrator migration tool</h3>
+          <p>I built a UiPath tool that exports source configurations to Excel and migrates Orchestrator entities to Automation Cloud. Interactive forms guide the operator through the workflow, and the tool uses Orchestrator REST APIs to work with the source and target environments.</p>
+          <p class="tools">Orchestrator REST APIs · UiPath Forms · Automation Cloud</p>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Document processing</p>
+          <h3>Vendor invoice automation</h3>
+          <p>I used OCR, document classification, and ML extractors to capture data from unstructured invoices. The automation validates invoice details against SAP Ariba, posts validated transactions to the ERP system, and sends email notifications for business approvals.</p>
+          <p class="tools">Document Understanding · SAP Ariba · OCR</p>
+        </article>
+        <article class="project">
+          <p class="eyebrow">Unattended automation</p>
+          <h3>Mainframe transaction processing</h3>
+          <p>I built a Dispatcher–Performer workflow that validates JSON transactions, queues them in Orchestrator, and navigates department-specific mainframe screens. It captures request numbers after submission and reports results in Excel.</p>
+          <p class="tools">REFramework · Orchestrator Queues · Mainframe</p>
+        </article>
+        <article class="project">
+          <p class="eyebrow">SAP automation</p>
+          <h3>Recurring payment processing</h3>
+          <p>I automated validation of SharePoint payment files, created recurring SAP payment entries, and reconciled results against SAP accrual data. The workflow captures exceptions and produces an updated Excel report for business review.</p>
+          <p class="tools">SAP GUI · SharePoint · Excel</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="details">
+      <div class="wrap section details-grid">
+        <section id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <ul class="records">
+            <li><h3>Senior Associate, Automation</h3><p>Accelirate Inc · Jun 2024 – Present</p></li>
+            <li><h3>Digital Engineer, RPA</h3><p>Sonata Software · Jan 2022 – May 2024</p></li>
+            <li><h3>Software Engineer</h3><p>Coforge · Oct 2019 – Jan 2022</p></li>
+          </ul>
+        </section>
+        <section id="certifications" aria-labelledby="certifications-title">
+          <h2 id="certifications-title">Certifications</h2>
+          <ul class="records">
+            <li><h3>Automation Developer Professional</h3><p>UiPath · Valid through Mar 2029</p></li>
+            <li><h3>Test Automation Engineer Professional</h3><p>UiPath · Valid through Mar 2028</p></li>
+            <li><h3>Specialized AI Professional</h3><p>UiPath · Valid through Oct 2027</p></li>
+            <li><h3>RPA Migration Specialist</h3><p>Blueprint Software Systems · Issued Apr 2024</p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <span>Chaitanya Doneparthi</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>
